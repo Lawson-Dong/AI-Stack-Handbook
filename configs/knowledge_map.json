@@ -1,0 +1,95 @@
+{
+  "groups": {
+    "algorithm": {
+      "zh": "模型与算法",
+      "en": "Models and algorithms"
+    },
+    "compute": {
+      "zh": "AI 计算基础设施",
+      "en": "AI infrastructure"
+    },
+    "data": {
+      "zh": "数据基础设施",
+      "en": "Data infrastructure"
+    },
+    "practice": {
+      "zh": "实践",
+      "en": "Practice"
+    }
+  },
+  "notes": {
+    "机器学习/机器学习葵花宝典.md": {
+      "zh": "正规方程与参数估计",
+      "en": "Normal equations and parameter estimation",
+      "groups": [
+        "algorithm"
+      ],
+      "en_path": "docs/en/notes/parameter-estimation.md"
+    },
+    "深度学习/深度学习葵花宝典/不同的layer.md": {
+      "zh": "Dropout 与推理模式",
+      "en": "Dropout at training and inference time",
+      "groups": [
+        "algorithm"
+      ],
+      "en_path": "docs/en/notes/dropout.md"
+    },
+    "深度学习/深度学习葵花宝典/迁移学习篇.md": {
+      "zh": "ResNet 迁移学习与分组学习率",
+      "en": "ResNet fine-tuning with parameter groups",
+      "groups": [
+        "algorithm",
+        "practice"
+      ],
+      "en_path": "docs/en/notes/resnet-fine-tuning.md"
+    },
+    "深度学习/深度学习葵花宝典/集成学习篇.md": {
+      "zh": "软投票与标签预测",
+      "en": "Soft voting and label prediction",
+      "groups": [
+        "algorithm",
+        "practice"
+      ],
+      "en_path": "docs/en/notes/soft-voting.md"
+    },
+    "AI Infra/AI Infra notes.md": {
+      "zh": "大语言模型推理请求流程",
+      "en": "How an LLM inference request is processed",
+      "groups": [
+        "compute"
+      ]
+    },
+    "深度学习/深度学习葵花宝典/算法侧AI Infra篇.md": {
+      "zh": "梯度、显存与权重存储",
+      "en": "Gradients, GPU memory and weight storage",
+      "groups": [
+        "compute"
+      ],
+      "en_path": "docs/en/notes/gpu-memory.md"
+    },
+    "深度学习/深度学习葵花宝典/特征工程篇.md": {
+      "zh": "从原始数据确定特征需求",
+      "en": "Identifying features in raw data",
+      "groups": [
+        "data"
+      ],
+      "en_path": "docs/en/notes/feature-engineering.md"
+    },
+    "深度学习/深度学习葵花宝典/训练篇.md": {
+      "zh": "用 DataLoader 组织训练与验证循环",
+      "en": "Training and evaluation loops with DataLoader",
+      "groups": [
+        "compute",
+        "data",
+        "practice"
+      ],
+      "en_path": "docs/en/notes/training-loop.md"
+    }
+  },
+  "folders_en": {
+    "AI Infra": "AI Infrastructure",
+    "机器学习": "Machine Learning",
+    "深度学习": "Deep Learning",
+    "深度学习/深度学习葵花宝典": "Deep Learning Handbook"
+  }
+}

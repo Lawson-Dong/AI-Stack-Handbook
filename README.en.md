@@ -2,9 +2,11 @@
 
 **A practical guide to the AI stack** · English | [简体中文](README.md)
 
-I use this handbook to work through questions that come up in AI projects and algorithm research. The notes connect mathematical reasoning with implementations and experiments. This edition includes the English translations of my Chinese notes alongside material originally written in English.
+I use this handbook to work through questions that come up in AI projects and algorithm research. The notes connect mathematical reasoning with implementations and experiments. The index links to English translations where available and marks notes that are available only in Chinese.
 
 The index follows the original Obsidian folders. All current notes focus on models and algorithms. There are no standalone AI Infra or Data Infra notes yet.
+
+The reinforcement learning file is empty. ManiSkill3 contains public excerpts, and TailNet has a short publication note only. Private material and local illustrations are omitted.
 
 <!-- AUTO-GENERATED-INDEX:START -->
 
@@ -12,16 +14,34 @@ The index follows the original Obsidian folders. All current notes focus on mode
 
 - **AI Infra/**
   - [How an LLM inference request is processed](AI%20Infra/AI%20Infra%20notes.md)
+- **Linux/**
+  - [Introduction](Linux/Introduction.md)
+  - [Linux Learning Note](Linux/Linux%20Learning%20Note.md)
+  - [Manage My First AI Experiment](Linux/Manage%20My%20First%20AI%20Experiment.md)
+  - [Setup Environment](Linux/Setup%20Environment.md)
+  - [Training Deep Neural Networks](Linux/Training%20Deep%20Neural%20Networks.md)
+- **Embodied AI/**
+  - [ManiSkill3 (Chinese, public excerpts)](%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/ManiSkill3.md)
+  - [Simulation data (Chinese)](%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/%E4%BB%BF%E7%9C%9F%E6%95%B0%E6%8D%AE%E7%AF%87.md)
+- **Reinforcement Learning/**
+  - [Reinforcement Learning Handbook (empty)](%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0/%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E8%91%B5%E8%8A%B1%E5%AE%9D%E5%85%B8.md)
 - **Machine Learning/**
   - [Normal equations and parameter estimation](docs/en/notes/parameter-estimation.md)
 - **Deep Learning/**
+  - [TailNet (publication note only)](%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/TailNet.md)
+  - [nano-GPT (Chinese)](%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/nano-GPT.md)
   - **Deep Learning Handbook/**
     - [Dropout at training and inference time](docs/en/notes/dropout.md)
+    - [Multi-task learning (Chinese)](%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%91%B5%E8%8A%B1%E5%AE%9D%E5%85%B8/%E5%A4%9A%E4%BB%BB%E5%8A%A1%E5%AD%A6%E4%B9%A0%E7%AF%87%20%28Multi-task%20Learning%29.md)
+    - [Data preparation and processing (Chinese)](%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%91%B5%E8%8A%B1%E5%AE%9D%E5%85%B8/%E6%95%B0%E6%8D%AE%E5%87%86%E5%A4%87%E4%B8%8E%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86%E7%AF%87.md)
+    - [Model architecture (Chinese)](%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%91%B5%E8%8A%B1%E5%AE%9D%E5%85%B8/%E6%9E%B6%E6%9E%84%EF%BC%88Architecture%29%E7%AF%87.md)
     - [Identifying features in raw data](docs/en/notes/feature-engineering.md)
+    - [Research and experiments (Chinese)](%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%91%B5%E8%8A%B1%E5%AE%9D%E5%85%B8/%E7%A0%94%E7%A9%B6%E5%92%8C%E5%AE%9E%E9%AA%8C%E7%AF%87.md)
     - [Gradients, GPU memory and weight storage](docs/en/notes/gpu-memory.md)
     - [Training and evaluation loops with DataLoader](docs/en/notes/training-loop.md)
     - [ResNet fine-tuning with parameter groups](docs/en/notes/resnet-fine-tuning.md)
     - [Soft voting and label prediction](docs/en/notes/soft-voting.md)
+  - [Deep Learning Handbook (Chinese)](%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%91%B5%E8%8A%B1%E5%AE%9D%E5%85%B8.md)
 
 <!-- AUTO-GENERATED-INDEX:END -->
 

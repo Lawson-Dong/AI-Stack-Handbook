@@ -2,7 +2,7 @@
 
 [English handbook](../../../README.en.md) · [Chinese original](../../../%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%91%B5%E8%8A%B1%E5%AE%9D%E5%85%B8/%E8%BF%81%E7%A7%BB%E5%AD%A6%E4%B9%A0%E7%AF%87.md)
 
-<!-- source-sha256: 8f2b0b68afdf216c98ef32623b2eb1f51693ed3d73fe5d220999fa6e3ef3e098 -->
+<!-- source-sha256: ca1a8b4a1ccb7500749baa92d2f2fcfd400561d11c478235f5912386f95278a4 -->
 
 ## Building a model from the ResNet family
 
@@ -75,6 +75,8 @@ When I fine-tune a model, I usually think of it in two parts, the backbone and t
 The classification head is often a linear layer.
 
 ## Different learning rates for the backbone and the head
+
+When I load a pretrained ResNet and train both parts together, I’m fine-tuning the backbone while training the new classification head from scratch. My intuition is that the head will take longer to converge, so I give the two parts different learning rates.
 
 ```python
 backbone_params = []

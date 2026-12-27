@@ -6,22 +6,42 @@
 
 目录沿用 Obsidian 原有结构。目前的笔记都属于算法侧，AI Infra 和 Data Infra 暂无独立笔记。
 
+原目录中的强化学习笔记是空白占位。ManiSkill3 只收录通用内容，TailNet 仅保留说明。未公开的配图和个人资料留在本地。
+
 <!-- AUTO-GENERATED-INDEX:START -->
 
 ## 笔记目录
 
 - **AI Infra/**
   - [AI Infra notes](AI%20Infra/AI%20Infra%20notes.md)
+- **Linux/**
+  - [Introduction](Linux/Introduction.md)
+  - [Linux Learning Note](Linux/Linux%20Learning%20Note.md)
+  - [Manage My First AI Experiment](Linux/Manage%20My%20First%20AI%20Experiment.md)
+  - [Setup Environment](Linux/Setup%20Environment.md)
+  - [Training Deep Neural Networks](Linux/Training%20Deep%20Neural%20Networks.md)
+- **具身智能/**
+  - [ManiSkill3](%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/ManiSkill3.md)
+  - [仿真数据篇](%E5%85%B7%E8%BA%AB%E6%99%BA%E8%83%BD/%E4%BB%BF%E7%9C%9F%E6%95%B0%E6%8D%AE%E7%AF%87.md)
+- **强化学习/**
+  - [强化学习葵花宝典](%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0/%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0%E8%91%B5%E8%8A%B1%E5%AE%9D%E5%85%B8.md)
 - **机器学习/**
   - [机器学习葵花宝典](%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0%E8%91%B5%E8%8A%B1%E5%AE%9D%E5%85%B8.md)
 - **深度学习/**
+  - [TailNet](%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/TailNet.md)
+  - [nano-GPT](%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/nano-GPT.md)
   - **深度学习葵花宝典/**
     - [不同的layer](%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%91%B5%E8%8A%B1%E5%AE%9D%E5%85%B8/%E4%B8%8D%E5%90%8C%E7%9A%84layer.md)
+    - [多任务学习篇 (Multi-task Learning)](%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%91%B5%E8%8A%B1%E5%AE%9D%E5%85%B8/%E5%A4%9A%E4%BB%BB%E5%8A%A1%E5%AD%A6%E4%B9%A0%E7%AF%87%20%28Multi-task%20Learning%29.md)
+    - [数据准备与数据处理篇](%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%91%B5%E8%8A%B1%E5%AE%9D%E5%85%B8/%E6%95%B0%E6%8D%AE%E5%87%86%E5%A4%87%E4%B8%8E%E6%95%B0%E6%8D%AE%E5%A4%84%E7%90%86%E7%AF%87.md)
+    - [架构（Architecture)篇](%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%91%B5%E8%8A%B1%E5%AE%9D%E5%85%B8/%E6%9E%B6%E6%9E%84%EF%BC%88Architecture%29%E7%AF%87.md)
     - [特征工程篇](%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%91%B5%E8%8A%B1%E5%AE%9D%E5%85%B8/%E7%89%B9%E5%BE%81%E5%B7%A5%E7%A8%8B%E7%AF%87.md)
+    - [研究和实验篇](%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%91%B5%E8%8A%B1%E5%AE%9D%E5%85%B8/%E7%A0%94%E7%A9%B6%E5%92%8C%E5%AE%9E%E9%AA%8C%E7%AF%87.md)
     - [算法侧AI Infra篇](%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%91%B5%E8%8A%B1%E5%AE%9D%E5%85%B8/%E7%AE%97%E6%B3%95%E4%BE%A7AI%20Infra%E7%AF%87.md)
     - [训练篇](%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%91%B5%E8%8A%B1%E5%AE%9D%E5%85%B8/%E8%AE%AD%E7%BB%83%E7%AF%87.md)
     - [迁移学习篇](%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%91%B5%E8%8A%B1%E5%AE%9D%E5%85%B8/%E8%BF%81%E7%A7%BB%E5%AD%A6%E4%B9%A0%E7%AF%87.md)
     - [集成学习篇](%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%91%B5%E8%8A%B1%E5%AE%9D%E5%85%B8/%E9%9B%86%E6%88%90%E5%AD%A6%E4%B9%A0%E7%AF%87.md)
+  - [深度学习葵花宝典](%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E8%91%B5%E8%8A%B1%E5%AE%9D%E5%85%B8.md)
 
 <!-- AUTO-GENERATED-INDEX:END -->
 

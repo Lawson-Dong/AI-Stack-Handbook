@@ -3,17 +3,47 @@
     "AI Infra/AI Infra notes.md": {
       "en": "How an LLM inference request is processed"
     },
+    "具身智能/ManiSkill3.md": {
+      "en": "ManiSkill3 (Chinese, public excerpts)"
+    },
+    "具身智能/仿真数据篇.md": {
+      "en": "Simulation data (Chinese)"
+    },
+    "强化学习/强化学习葵花宝典.md": {
+      "en": "Reinforcement Learning Handbook (empty)"
+    },
     "机器学习/机器学习葵花宝典.md": {
       "en": "Normal equations and parameter estimation",
       "en_path": "docs/en/notes/parameter-estimation.md"
+    },
+    "深度学习/TailNet.md": {
+      "en": "TailNet (publication note only)"
+    },
+    "深度学习/nano-GPT.md": {
+      "en": "nano-GPT (Chinese)"
+    },
+    "深度学习/深度学习葵花宝典.md": {
+      "en": "Deep Learning Handbook (Chinese)"
     },
     "深度学习/深度学习葵花宝典/不同的layer.md": {
       "en": "Dropout at training and inference time",
       "en_path": "docs/en/notes/dropout.md"
     },
+    "深度学习/深度学习葵花宝典/多任务学习篇 (Multi-task Learning).md": {
+      "en": "Multi-task learning (Chinese)"
+    },
+    "深度学习/深度学习葵花宝典/数据准备与数据处理篇.md": {
+      "en": "Data preparation and processing (Chinese)"
+    },
+    "深度学习/深度学习葵花宝典/架构（Architecture)篇.md": {
+      "en": "Model architecture (Chinese)"
+    },
     "深度学习/深度学习葵花宝典/特征工程篇.md": {
       "en": "Identifying features in raw data",
       "en_path": "docs/en/notes/feature-engineering.md"
+    },
+    "深度学习/深度学习葵花宝典/研究和实验篇.md": {
+      "en": "Research and experiments (Chinese)"
     },
     "深度学习/深度学习葵花宝典/算法侧AI Infra篇.md": {
       "en": "Gradients, GPU memory and weight storage",
@@ -36,6 +66,8 @@
     "AI Infra": "AI Infra",
     "机器学习": "Machine Learning",
     "深度学习": "Deep Learning",
-    "深度学习/深度学习葵花宝典": "Deep Learning Handbook"
+    "深度学习/深度学习葵花宝典": "Deep Learning Handbook",
+    "具身智能": "Embodied AI",
+    "强化学习": "Reinforcement Learning"
   }
 }

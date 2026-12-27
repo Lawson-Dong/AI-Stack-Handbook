@@ -1,6 +1,6 @@
 # Maintaining the handbook
 
-[English handbook](../../README.en.md) · [Chinese guide](../maintenance.md) · [Knowledge map](knowledge-structure.md) · [Contributing](contributing.md)
+[English handbook](../../README.en.md) · [Chinese guide](../maintenance.md) · [Notes by folder](knowledge-structure.md) · [Contributing](contributing.md)
 
 ## Adding a note
 
@@ -8,7 +8,7 @@ Run commands from the repository root. On Windows, use `Set-Location -LiteralPat
 
 1. Decide what can be shared before creating a file. Keep private material in the ignored `private/` folder or add the exact path to `.git/info/exclude` first, for example `/notes/draft.md`. This rule belongs to the current checkout. Verify it with `git check-ignore -v -- 'notes/draft.md'`. Review already tracked files separately.
 2. Create a UTF-8 Markdown file in an existing topic folder in Obsidian. Use your own style or copy the [experiment template](experiment.md). No changes to plugins, frontmatter or default attachment settings are required.
-3. Keep one source note. New notes enter the folder index automatically. Use the [mapping guide](knowledge-structure.md) to add topics, translations and project entry points. Include only public names in shared configuration.
+3. Follow the existing folders. Once you approve and stage a new note, it appears in the next homepage update. See [Notes by folder](knowledge-structure.md).
 4. Run `python -B scripts/maintain.py` and review the homepage changes and diagnostics. Before submitting, run the same commands as CI.
 
 ```powershell

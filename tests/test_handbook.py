@@ -135,9 +135,8 @@ class IndexTests(Repo):
         self.write("templates/模板.md")
         self.write("docs/help.md")
         self.write(".obsidian/app.json")
-        self.mapping = {"groups": {"one": {"zh": "方向一", "en": "First"},
-                                   "two": {"zh": "方向二", "en": "Second"}},
-                        "notes": {self.note: {"groups": ["one", "two"], "zh": "示例", "en": "Sample"}}}
+        self.git("add", "--", self.note, "未分类.md")
+        self.mapping = {"notes": {self.note: {"en": "Sample"}}}
         self.config = self.write(index.MAP, json.dumps(self.mapping, ensure_ascii=False))
         for name in ("README.md", "README.en.md"):
             self.write(name, f"\ufeff# 手写开头\r\n{index.START}\r\n旧内容\r\n{index.END}\r\n手写尾部")
@@ -158,8 +157,7 @@ class IndexTests(Repo):
         self.assertTrue(zh.endswith("\r\n手写尾部"))
         self.assertNotIn("\n", zh.replace("\r\n", ""))
         self.assertIn("未分类", zh)
-        self.assertIn("%20%28v2%29%20%235%25%2B%5B", zh)
-        self.assertEqual(zh.count("[示例]("), 2)
+        self.assertEqual(zh.count("%20%28v2%29%20%235%25%2B%5B"), 1)
         self.assertIn("[Sample]", (self.root / "README.en.md").read_text(encoding="utf8"))
         self.assertNotIn("保留", zh)
         self.assertNotIn("模板", zh)
@@ -168,10 +166,27 @@ class IndexTests(Repo):
         self.assertEqual(self.update(check=True), 0)
         self.assertEqual(before, self.snapshot())
         self.write("例子/新文.md")
+        self.assertEqual(self.update(check=True), 0)
+        self.assertIn("新文", index.tree(Workspace(self.root, full=True).notes))
+        self.git("add", "--", "例子/新文.md")
         self.assertEqual(self.update(check=True), 1)
         self.update()
         self.assertIn("新文", (self.root / "README.md").read_text(encoding="utf8"))
         self.assertEqual(before[self.config], self.snapshot()[self.config])
+
+    def test_original_folders_are_the_only_navigation(self):
+        for name in ("AI Infra/推理.md", "深度学习/专题/算法侧AI Infra篇.md", "具身智能/仿真.md"):
+            self.write(name, "# 示例")
+            self.git("add", "--", name)
+        self.assertEqual(self.update(), 0)
+        for file in ("README.md", "README.en.md"):
+            body = (self.root / file).read_text(encoding="utf8")
+            self.assertIn("- **AI Infra/**\n  - [推理]", body)
+            self.assertIn("- **深度学习/**\n  - **专题/**\n    - [算法侧AI Infra篇]", body)
+            self.assertEqual(body.count("[算法侧AI Infra篇]"), 1)
+            self.assertIn("- **具身智能/**\n  - [仿真]", body)
+            self.assertNotIn("### ", body)
+            self.assertNotIn("<details>", body)
 
     def test_marker_protection_validates_both_first(self):
         self.write("README.en.md", "untouched")
@@ -195,9 +210,11 @@ class IndexTests(Repo):
         self.write(target, f"# Sample\n\n<!-- source-sha256: {digest} -->\n")
         self.mapping["notes"][self.note]["en_path"] = target
         self.write(index.MAP, json.dumps(self.mapping))
+        self.assertEqual(self.update(check=True), 1)
+        self.git("add", "--", target)
         self.assertEqual(self.update(), 0)
         english = self.root / "README.en.md"
-        self.assertEqual(english.read_text(encoding="utf8").count(f"]({target})"), 3)
+        self.assertEqual(english.read_text(encoding="utf8").count(f"]({target})"), 1)
         self.assertNotIn(target, (self.root / "README.md").read_text(encoding="utf8"))
         self.write(self.note, "# 标题\n新增内容")
         self.assertEqual(self.update(check=True), 1)

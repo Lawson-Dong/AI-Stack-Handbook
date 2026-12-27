@@ -8,7 +8,7 @@
 
 1. 先决定公开范围。新建私人记录可使用已忽略的 `private/`，也可以先在 `.git/info/exclude` 里写精确的仓库相对路径，例如 `/某个目录/待审.md`。这个文件只留在当前 Git 工作区。使用 `git check-ignore -v -- '某个目录/待审.md'` 核对。已跟踪文件须单独复核。
 2. 在 Obsidian 沿用已有目录，新建 UTF-8 Markdown。正文按自己的方式写。实验记录可以选用[实验模板](../templates/experiment.md)。无需更改插件、Frontmatter 或附件默认位置。
-3. 同一篇笔记只维护一次。新笔记自动进入原目录，主题和项目入口按[映射说明](knowledge-structure.md)人工设置。共享映射只写可公开的名称。
+3. 新笔记沿用原目录，无需单独分类。确认可公开后按文件暂存，首页会在下次更新时列出。详见[笔记目录](knowledge-structure.md)。
 4. 日常运行 `python -B scripts/maintain.py`。检查首页改动和提示，准备提交前运行与 CI 相同的两条命令。
 
 ```powershell

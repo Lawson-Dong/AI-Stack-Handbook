@@ -13,7 +13,7 @@ Small, independently verifiable changes are easiest to review. Preserve the auth
 ## Submitting changes
 
 - Start a branch from the latest main branch. The source notes are primarily in Simplified Chinese and use English technical vocabulary where helpful. Templates are optional.
-- Place new notes in the existing subject folders. Use the [topic mapping guide](knowledge-structure.md) and the relative-link examples in [Maintenance](maintenance.md).
+- Place new notes in the [existing Obsidian folders](knowledge-structure.md). Follow the relative-link examples in [Maintenance](maintenance.md).
 - Identify your sources, permissions and changes. Contribute only material you have the right to share. Read the [repository license](../../LICENSE) and resolve any questions about reuse before merging.
 - From the repository root, run the following checks and review both homepages and the files you intend to submit. Keep local review reports private.
 

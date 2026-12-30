@@ -3,11 +3,20 @@
     "AI Infra/AI Infra notes.md": {
       "en": "How an LLM inference request is processed"
     },
+    "Urban Elements ReID Challenge 2027.md": {
+      "en": "Urban Elements ReID Challenge 2027 (Chinese)"
+    },
     "具身智能/ManiSkill3.md": {
       "en": "ManiSkill3 (Chinese, public excerpts)"
     },
+    "具身智能/VLA模型.md": {
+      "en": "Vision-language-action models (Chinese)"
+    },
     "具身智能/仿真数据篇.md": {
       "en": "Simulation data (Chinese)"
+    },
+    "具身智能/控制工程知识.md": {
+      "en": "Control engineering (Chinese)"
     },
     "强化学习/强化学习葵花宝典.md": {
       "en": "Reinforcement Learning Handbook (empty)"
@@ -29,6 +38,9 @@
       "en": "Dropout at training and inference time",
       "en_path": "docs/en/notes/dropout.md"
     },
+    "深度学习/深度学习葵花宝典/优化目标和损失函数.md": {
+      "en": "Optimization objectives and loss functions (Chinese)"
+    },
     "深度学习/深度学习葵花宝典/多任务学习篇 (Multi-task Learning).md": {
       "en": "Multi-task learning (Chinese)"
     },
@@ -48,6 +60,9 @@
     "深度学习/深度学习葵花宝典/算法侧AI Infra篇.md": {
       "en": "Gradients, GPU memory and weight storage",
       "en_path": "docs/en/notes/gpu-memory.md"
+    },
+    "深度学习/深度学习葵花宝典/表征学习篇.md": {
+      "en": "Representation learning (Chinese)"
     },
     "深度学习/深度学习葵花宝典/训练篇.md": {
       "en": "Training and evaluation loops with DataLoader",
